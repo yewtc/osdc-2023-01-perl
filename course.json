@@ -1,5 +1,8 @@
 {
     "title": "OSDC for Perl developers 2023.01",
     "id": "osdc-2023-01-perl",
-    "start_date": "2023.01.24"
+    "github_pages": true,
+    "projects": true,
+    "start_date": "2023.01.24",
+    "end_date": null
 }
